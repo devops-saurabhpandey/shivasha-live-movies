@@ -1,0 +1,6 @@
+{
+  "appId": "com.shivasha.livemovies",
+  "appName": "Shivasha Live Movies",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}
