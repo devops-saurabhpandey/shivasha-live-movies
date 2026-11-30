@@ -17,7 +17,7 @@ npm run dev
 ```
 
 ## Movie data
-The app ships with clearly labelled sample titles so it works immediately. To enable live metadata, create a TMDB API Read Access Token and add it as `VITE_TMDB_TOKEN` in your deployment environment. TMDB attribution and terms apply. No token is committed to this repository.
+The app ships with clearly labelled sample titles so it works immediately. For live metadata, configure the public API base URL as `VITE_SHIVASHA_API_URL` in the web/Android build environment. The app then requests `/api/movies` from Shivasha Cloud. Store `TMDB_READ_ACCESS_TOKEN` only in the Shivasha Cloud server environment; never use a `VITE_` variable for a private token. Configure `MOVIES_ALLOWED_ORIGINS` on the server for the exact website and Capacitor origins. TMDB terms and attribution requirements apply. Without a configured API base URL and server token, the app remains in sample-catalogue mode.
 
 ## Android APK
 Push to `main` or manually run **Build Android APK** from GitHub Actions. The workflow builds a debug APK and uploads it as an artifact. A debug APK is for testing, not Play Store release.
