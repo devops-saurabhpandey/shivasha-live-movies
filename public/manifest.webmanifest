@@ -1,0 +1,10 @@
+{
+  "name": "Shivasha Live Movies",
+  "short_name": "Shivasha Movies",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090b13",
+  "theme_color": "#090b13",
+  "description": "Discover movies and official trailers.",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
