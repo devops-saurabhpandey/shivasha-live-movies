@@ -20,7 +20,7 @@ const saveOfflineVideo=async file=>{const db=await openOfflineDB();return new Pr
 const readOfflineVideo=async id=>{const db=await openOfflineDB();return new Promise((resolve,reject)=>{const request=db.transaction('videos').objectStore('videos').get(id);request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error)})};
 const deleteOfflineVideo=async id=>{const db=await openOfflineDB();return new Promise((resolve,reject)=>{const tx=db.transaction('videos','readwrite');tx.objectStore('videos').delete(id);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)})};
 const formatSize=bytes=>bytes>1024**3?(bytes/1024**3).toFixed(2)+' GB':bytes>1024**2?(bytes/1024**2).toFixed(1)+' MB':(bytes/1024).toFixed(0)+' KB';
-const moviesApiBase=(import.meta.env.VITE_SHIVASHA_API_URL||'').replace(/\\/$/,'');
+const moviesApiBase=(import.meta.env.VITE_SHIVASHA_API_URL||'').replace(/\/$/,'');
 function App(){
  const[lang,setLang]=useState('en'),[query,setQuery]=useState(''),[category,setCategory]=useState('All'),[movies,setMovies]=useState(samples),[collection,setCollection]=useState('trending'),[saved,setSaved]=useState(()=>JSON.parse(localStorage.getItem('shivasha-watchlist')||'[]')),[selected,setSelected]=useState(null),[loading,setLoading]=useState(false),[notice,setNotice]=useState(''),[offlineVideos,setOfflineVideos]=useState([]),[playingOffline,setPlayingOffline]=useState(null),[offlineNotice,setOfflineNotice]=useState('');
  const hi=lang==='hi';
