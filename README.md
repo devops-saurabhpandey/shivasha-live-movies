@@ -1,0 +1,31 @@
+# Shivasha Live Movies
+
+A public, mobile-first movie discovery and legally sourced streaming companion.
+
+## What it does
+- Browse curated movie discovery categories and search titles.
+- Hindi and English interface labels, with language-ready structure for regional languages.
+- Movie details, official trailers, watchlist saved on-device.
+- PWA install support and an Android APK build workflow.
+- Streaming is shown only when a verified, authorized provider URL is configured. This project does not host, scrape, or redistribute copyrighted movies.
+
+## Run locally
+```bash
+npm install
+npm run dev
+```
+
+## Movie data
+The app ships with clearly labelled sample titles so it works immediately. To enable live metadata, create a TMDB API Read Access Token and add it as `VITE_TMDB_TOKEN` in your deployment environment. TMDB attribution and terms apply. No token is committed to this repository.
+
+## Android APK
+Push to `main` or manually run **Build Android APK** from GitHub Actions. The workflow builds a debug APK and uploads it as an artifact. A debug APK is for testing, not Play Store release.
+
+## Languages
+The initial interface supports Hindi and English. The language selector is structured for additional languages; translations should be reviewed by native speakers before release.
+
+## Copyright & safety
+Movie playback links must point to official rights-holder or licensed services. Trailers use official YouTube embeds where available. Do not add pirated streams, torrent links, or unauthorized downloads.
+
+## License
+MIT for the original application code. Third-party names, artwork, metadata, and media remain owned by their respective rights holders.
