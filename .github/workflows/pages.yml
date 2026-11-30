@@ -20,6 +20,8 @@ jobs:
           node-version: 20
       - run: npm install
       - name: Build web app
+        env:
+          VITE_SHIVASHA_API_URL: ${{ vars.SHIVASHA_API_URL }}
         run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
