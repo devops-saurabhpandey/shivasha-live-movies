@@ -6,6 +6,7 @@ A public, mobile-first movie discovery and legally sourced streaming companion.
 - Browse curated movie discovery categories and search titles.
 - Hindi and English interface labels, with language-ready structure for regional languages.
 - Movie details, official trailers, watchlist saved on-device, and a **Download options** link that helps users find official licensed purchase/offline-download providers.
+- A private **Offline Library**: import video files you own or are authorized to download, store them in this browser's IndexedDB storage, and play them offline. Files are not uploaded to Shivasha servers.
 - PWA install support and an Android APK build workflow.
 - Streaming is shown only when a verified, authorized provider URL is configured. This project does not host, scrape, or redistribute copyrighted movies.
 
@@ -25,7 +26,7 @@ Push to `main` or manually run **Build Android APK** from GitHub Actions. The wo
 The initial interface supports Hindi and English. The language selector is structured for additional languages; translations should be reviewed by native speakers before release.
 
 ## Copyright & safety
-Movie playback and download links must point to official rights-holder or licensed services. Download options are discovery links only; the app does not host movie files or bypass provider restrictions. Trailers use official YouTube embeds where available. Do not add pirated streams, torrent links, or unauthorized downloads.
+Movie playback and download links must point to official rights-holder or licensed services. Download options are discovery links only; the app does not host movie files or bypass provider restrictions. The Offline Library stores user-selected files locally on the device/browser only. Browser storage limits apply, and clearing site data or uninstalling the app can erase saved files. Trailers use official YouTube embeds where available. Do not add pirated streams, torrent links, or unauthorized downloads.
 
 ## License
 MIT for the original application code. Third-party names, artwork, metadata, and media remain owned by their respective rights holders.
